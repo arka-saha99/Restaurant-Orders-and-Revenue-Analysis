@@ -1,1 +1,1 @@
-# Restaurant-Orders-and-Revenue-Analysis
+This project focuses on analysing restaurant orders and revenue using data analysis and visualization techniques. It explores sales performance, customer orders, payment methods, discounts, waiting times, and branch-wise performance to identify useful business insights and trends.
